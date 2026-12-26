@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #090a0f;
+  --color-paper: #f4f3f7;
+  --color-blue: #6f8dff;
+  --color-violet: #a58aff;
+  --font-sans: "Inter", "Segoe UI", sans-serif;
+  --font-mono: "SFMono-Regular", Consolas, monospace;
+}
+
+:root {
+  font-family: var(--font-sans);
+  color: #f4f3f7;
+  background: #090a0f;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --bg: #090a0f;
+  --surface: #101117;
+  --surface-raised: #14151d;
+  --text: #f4f3f7;
+  --muted: #a0a1ad;
+  --dim: #737582;
+  --line: rgba(236, 237, 255, 0.11);
+  --line-bright: rgba(236, 237, 255, 0.2);
+  --blue: #7894ff;
+  --violet: #ad91ff;
+  --content-width: 1160px;
+  --page-gutter: clamp(18px, 4vw, 36px);
+  --section-space: clamp(72px, 8vw, 112px);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  scroll-behavior: smooth;
+  scroll-padding-top: 82px;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+}
+
+body,
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+a {
+  color: inherit;
+}
+
+a {
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+}
+
+::selection {
+  color: #fff;
+  background: rgba(120, 148, 255, 0.42);
+}
+
+:focus-visible {
+  outline: 2px solid #a8b7ff;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
