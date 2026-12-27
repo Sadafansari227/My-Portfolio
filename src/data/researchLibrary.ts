@@ -33,7 +33,7 @@ export const myResearchPaper: ResearchPaper = {
   status: 'Working Draft',
   owner: 'my-research',
   documentType: 'Literature-informed design study / proposed conceptual framework',
-  pdfPath: '/research/my-research/human-centered-ai-career-guidance-sadaf-ansari.pdf',
+  pdfPath: `${import.meta.env.BASE_URL}research/my-research/human-centered-ai-career-guidance-sadaf-ansari.pdf`,
   sourceName: "G. M. Momin Women's College, University of Mumbai",
   researchSlug: 'human-centered-ai',
   programme: 'B.Sc. Information Technology',

@@ -4,7 +4,7 @@ import { useEffect, useRef } from 'react'
 import { usePublicPdfAvailability } from '../hooks/usePublicPdfAvailability'
 import { ScrollReveal } from './ScrollReveal'
 
-const cvPath = '/documents/Sadaf_Ansari_CV.pdf'
+const cvPath = `${import.meta.env.BASE_URL}documents/Sadaf_Ansari_CV.pdf`
 
 export function Hero() {
   const cvAvailability = usePublicPdfAvailability(cvPath)
@@ -127,7 +127,7 @@ function SystemVisual() {
       <div className="portrait-projection" aria-hidden="true">
         <motion.img
           className="hologram-portrait"
-          src="/images/sadaf-portrait.png"
+          src={`${import.meta.env.BASE_URL}images/sadaf-portrait.png`}
           alt=""
           draggable={false}
           loading="eager"
